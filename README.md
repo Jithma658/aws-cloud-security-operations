@@ -39,7 +39,7 @@ This project focuses on implementing security best practices, identity and acces
 |---|---|---|
 | 01 | AWS Account Security and CLI Authentication | Completed |
 | 02 | IAM Fundamentals | Completed |
-| 03 | Least Privilege and Permission Testing | Planned |
+| 03 | Least Privilege and Permission Testing | Completed |
 | 04 | VPC and Network Security | Planned |
 | 05 | EC2 Security | Planned |
 | 06 | S3 Security | Planned |
@@ -65,6 +65,20 @@ This project focuses on implementing security best practices, identity and acces
 - Temporary security credentials
 
 [View Lab 02 Documentation](labs/02-iam-fundamentals.md)
+
+### Lab 03 — IAM Policies and Least Privilege
+
+- Customer-managed IAM policy development
+- JSON policy structure and ARN syntax
+- Excessive permission identification and remediation
+- Resource-level and action-level access restrictions
+- Explicit Deny and policy conflict validation
+- Conditional access using aws:SecureTransport
+- Encryption in transit enforcement
+- Blast radius reduction
+
+[View Lab 03 Documentation](labs/03-iam-policies-least-privilege.md)
+
 
 ## Security Practices
 
