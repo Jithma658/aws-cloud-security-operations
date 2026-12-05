@@ -38,7 +38,7 @@ This project focuses on implementing security best practices, identity and acces
 | Lab | Description | Status |
 |---|---|---|
 | 01 | AWS Account Security and CLI Authentication | Completed |
-| 02 | IAM Fundamentals | Planned |
+| 02 | IAM Fundamentals | Completed |
 | 03 | Least Privilege and Permission Testing | Planned |
 | 04 | VPC and Network Security | Planned |
 | 05 | EC2 Security | Planned |
@@ -53,6 +53,18 @@ This project focuses on implementing security best practices, identity and acces
 ## Lab Documentation
 
 - [Lab 01 - AWS Account Security](labs/01-account-security.md)
+
+### Lab 02 — AWS IAM Fundamentals
+
+- IAM user and group management
+- Group-based permission inheritance
+- Multi-factor authentication
+- IAM Policy Simulator
+- Allowed and implicitly denied permissions
+- IAM service roles and trust relationships
+- Temporary security credentials
+
+[View Lab 02 Documentation](labs/02-iam-fundamentals.md)
 
 ## Security Practices
 
